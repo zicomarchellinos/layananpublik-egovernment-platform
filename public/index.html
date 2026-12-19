@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LayananPublik — Portal E-Government Kota Arunika</title>
+<meta name="description" content="Demo portofolio portal e-government fiktif Pemerintah Kota Arunika. Bukan situs resmi pemerintah.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="disclaimer" role="note">⚠ Demo portofolio, bukan situs resmi pemerintah — Pemerintah Kota Arunika adalah instansi fiktif.</div>
+<div class="utility"><div class="wrap util-in">
+  <nav><a href="#" data-nav="beranda" data-i18n="home">Beranda</a><a href="#" data-nav="ppid">PPID</a><a href="#" data-nav="kontak" data-i18n="contact">Kontak</a><a href="#" data-nav="faq">FAQ</a></nav>
+  <div class="util-right">
+    <span class="font-tools" aria-label="Ukuran huruf"><button id="fontMinus" title="Perkecil huruf">A-</button><button id="fontReset" title="Ukuran normal">A</button><button id="fontPlus" title="Perbesar huruf">A+</button></span>
+    <span class="lang"><button id="langId" class="active">ID</button>|<button id="langEn">EN</button></span>
+  </div>
+</div></div>
+<header class="site-header"><div class="wrap header-in">
+  <a class="brand" href="#" data-nav="beranda">
+    <svg class="emblem" viewBox="0 0 64 64" role="img" aria-label="Lambang generik Kota Arunika"><path d="M32 3 56 10v20c0 16-10 26-24 31C18 56 8 46 8 30V10Z" fill="#0B3D91"/><path d="M32 8l19 5.5V30c0 13-8 21.5-19 26C21 51.5 13 43 13 30V13.5Z" fill="#fff"/><path d="M32 15l3.2 7.4 8 .7-6 5.3 1.8 7.8L32 32l-7 4.2 1.8-7.8-6-5.3 8-.7Z" fill="#C8102E"/><path d="M18 44c4.5 3 9.3 4.5 14 4.5S41.5 47 46 44l-2 5c-7.5 4-16.5 4-24 0Z" fill="#0B3D91"/></svg>
+    <span><strong>PEMERINTAH KOTA ARUNIKA</strong><small>Dinas Komunikasi dan Informatika</small><em>LayananPublik — Portal E-Government</em></span>
+  </a>
+  <form id="headerSearch" class="header-search"><input id="headerSearchInput" type="search" placeholder="Cari layanan… (mis. KTP, paspor, pajak)" aria-label="Cari layanan"><button type="submit" data-i18n="search">Cari</button></form>
+  <div id="authBox" class="auth-box"></div>
+</div></header>
+<div class="flag-strip" aria-hidden="true"><span class="red"></span><span class="white"></span></div>
+<nav class="main-nav"><div class="wrap nav-in" id="mainNav">
+  <a href="#" data-nav="beranda" data-i18n="home">Beranda</a>
+  <a href="#" data-nav="layanan" data-i18n="services">Layanan</a>
+  <a href="#" data-nav="antrian" data-i18n="queue">Antrian Online</a>
+  <a href="#" data-nav="cek" data-i18n="track">Cek Status</a>
+  <a href="#" data-nav="berita" data-i18n="news">Berita</a>
+  <a href="#" data-nav="transparansi" data-i18n="transparency">Transparansi APBD</a>
+  <a href="#" data-nav="ppid">PPID</a>
+  <a href="#" data-nav="kontak" data-i18n="contact">Kontak</a>
+  <a href="#" data-nav="admin" id="navAdmin" hidden>Admin</a>
+</div></nav>
+<div class="wrap breadcrumb" id="breadcrumb">Beranda</div>
+<main class="wrap" id="app" tabindex="-1"></main>
+<footer class="site-footer"><div class="wrap footer-grid">
+  <div><h3>Pemerintah Kota Arunika</h3><p>Dinas Komunikasi dan Informatika<br>Jl. Merdeka Arunika No. 1, Arunika Pusat,<br>Kota Arunika (alamat fiktif)</p><p>Telepon: (021) 000-0000 · Call Center: <strong>112</strong><br>Email: diskominfo@arunika.example.go.id</p></div>
+  <div><h3 data-i18n="hours">Jam Layanan</h3><p>Senin–Jumat<br>08.00–15.30 WIB<br>Istirahat 12.00–13.00 WIB</p><p>Sabtu–Minggu &amp; hari libur: tutup<br>(layanan daring tetap tersedia)</p></div>
+  <div><h3 data-i18n="quicklinks">Tautan Cepat</h3><ul class="foot-links">
+    <li><a href="#" data-nav="layanan">Semua Layanan</a></li><li><a href="#" data-nav="antrian">Antrian Online</a></li>
+    <li><a href="#" data-nav="cek">Cek Status Pengajuan</a></li><li><a href="#" data-nav="transparansi">Transparansi APBD</a></li>
+    <li><a href="#" data-nav="ppid">Permohonan Informasi (PPID)</a></li><li><a href="#" data-nav="faq">FAQ</a></li></ul></div>
+  <div><h3>LayananPublik</h3><p>Portal layanan publik satu pintu Kota Arunika (fiktif).</p><p class="foot-disclaimer">Demo portofolio, bukan situs resmi pemerintah. Seluruh data bersifat fiktif dan tidak terhubung ke sistem pemerintah mana pun.</p></div>
+</div><div class="wrap copyright">© 2026 Pemerintah Kota Arunika (fiktif) — Dinas Komunikasi dan Informatika. Demo portofolio.</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body></html>
